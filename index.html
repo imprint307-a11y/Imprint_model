@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio طبي احترافي لطبيب يعرض الخبرة، المؤهلات، الخدمات الطبية، الإنجازات وطرق الحجز والتواصل." />
+  <title>Dr. Adam Kareem | Medical Portfolio</title>
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/20I1SrX5C5i5OaBsZHUxZUMx+6t8YbA4iNKc5xL5GP9f1jzF/T8Qh2G4w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site-loader" id="siteLoader" aria-hidden="true">
+    <div class="loader-mark">
+      <i class="fa-solid fa-heart-pulse"></i>
+    </div>
+    <p>Loading medical profile...</p>
+  </div>
+
+  <header class="header" id="header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="#home" class="brand" aria-label="Go to home">
+        <span class="brand-icon"><i class="fa-solid fa-stethoscope"></i></span>
+        <span>
+          <strong>Dr. Adam Kareem</strong>
+          <small>Medical Portfolio</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+        <li><a href="#about" class="nav-link">عن الطبيب</a></li>
+        <li><a href="#services" class="nav-link">الخدمات</a></li>
+        <li><a href="#portfolio" class="nav-link">الأعمال</a></li>
+        <li><a href="#credentials" class="nav-link">المؤهلات</a></li>
+        <li><a href="#booking" class="nav-link">الحجز</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="#booking" class="btn btn-primary nav-cta">احجز موعد</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-bg"></div>
+      <div class="container hero-grid">
+        <div class="hero-content" data-aos="fade-left">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            متاح للاستشارات الطبية وفرص العمل السريرية
+          </div>
+
+          <h1>
+            حساب طبي احترافي يبني <span>الثقة</span> قبل الموعد الأول.
+          </h1>
+
+          <p class="hero-text">
+            طبيب عام حديث التخرّج، يجمع بين المعرفة السريرية، مهارات التواصل،
+            والتعامل الإنساني مع المرضى. هذا البروفايل صُمّم ليكون بوابة تعريفية
+            للمرضى، المستشفيات، العيادات، والجهات الصحية.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary">
+              <i class="fa-regular fa-calendar-check"></i>
+              حجز / تواصل
+            </a>
+            <a href="#portfolio" class="btn btn-ghost">
+              <i class="fa-solid fa-briefcase-medical"></i>
+              عرض الأعمال الطبية
+            </a>
+          </div>
+
+          <div class="trust-strip" aria-label="Trust indicators">
+            <div>
+              <strong>+1200</strong>
+              <span>ساعة تدريب سريري</span>
+            </div>
+            <div>
+              <strong>8</strong>
+              <span>أقسام طبية</span>
+            </div>
+            <div>
+              <strong>4.9/5</strong>
+              <span>تقييم تواصل ورعاية</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-aos="fade-right">
+          <div class="doctor-card glass-card">
+            <div class="image-shell">
+              <img
+                src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=80"
+                alt="Professional doctor portrait"
+                loading="eager"
+              />
+              <span class="verified-badge"><i class="fa-solid fa-check"></i> Verified</span>
+            </div>
+
+            <div class="doctor-info">
+              <h2>Dr. Adam Kareem</h2>
+              <p>General Practitioner | Patient-Centered Care</p>
+              <div class="doctor-tags">
+                <span>Emergency Basics</span>
+                <span>Internal Medicine</span>
+                <span>Health Education</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-card card-1">
+            <i class="fa-solid fa-user-doctor"></i>
+            <span>Clinical Excellence</span>
+          </div>
+          <div class="floating-card card-2">
+            <i class="fa-solid fa-shield-heart"></i>
+            <span>Patient Safety</span>
+          </div>
+          <div class="floating-card card-3">
+            <i class="fa-solid fa-certificate"></i>
+            <span>Certified Skills</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container two-col">
+        <div class="section-copy" data-aos="fade-up">
+          <span class="section-label">About the Doctor</span>
+          <h2>نبذة طبية مركّزة تعطي انطباع ثقة من أول قراءة</h2>
+          <p>
+            أؤمن أن الطب ليس تشخيصًا وعلاجًا فقط، بل هو وضوح، إنصات، وقرار مبني
+            على دليل. هدفي هو تقديم رعاية آمنة، شرح مبسّط للمريض، وخطة متابعة
+            واضحة تساعده يفهم حالته ويتعاون في العلاج.
+          </p>
+          <p>
+            هذا الموقع يجمع الخبرات، الشهادات، الخدمات، الحالات التعليمية،
+            المشاركات العلمية، ومعلومات التواصل في مكان واحد لتسهيل الوصول
+            للمرضى والجهات الطبية وفرص التدريب والعمل.
+          </p>
+
+          <div class="signature-box">
+            <div>
+              <strong>Core Promise</strong>
+              <span>Evidence-based care with human communication.</span>
+            </div>
+            <i class="fa-solid fa-hand-holding-medical"></i>
+          </div>
+        </div>
+
+        <div class="skills-panel glass-card" data-aos="fade-up" data-aos-delay="100">
+          <h3>Clinical Strengths</h3>
+          <div class="skill-item">
+            <div><span>Patient Communication</span><b>95%</b></div>
+            <progress value="95" max="100"></progress>
+          </div>
+          <div class="skill-item">
+            <div><span>History Taking & Physical Exam</span><b>90%</b></div>
+            <progress value="90" max="100"></progress>
+          </div>
+          <div class="skill-item">
+            <div><span>Emergency Initial Assessment</span><b>84%</b></div>
+            <progress value="84" max="100"></progress>
+          </div>
+          <div class="skill-item">
+            <div><span>Medical Documentation</span><b>92%</b></div>
+            <progress value="92" max="100"></progress>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-label">Medical Services</span>
+          <h2>الخدمات الطبية الأساسية</h2>
+          <p>قسم واضح للمريض أو جهة التوظيف: ماذا يستطيع الطبيب أن يقدّم؟</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card" data-aos="zoom-in">
+            <i class="fa-solid fa-notes-medical"></i>
+            <h3>General Consultation</h3>
+            <p>أخذ تاريخ مرضي، فحص سريري، تقييم أولي، وخطة متابعة أو تحويل مناسبة.</p>
+          </article>
+
+          <article class="service-card" data-aos="zoom-in" data-aos-delay="80">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <h3>Chronic Disease Follow-up</h3>
+            <p>متابعة الضغط، السكري، عوامل الخطورة، الالتزام الدوائي وتثقيف المريض.</p>
+          </article>
+
+          <article class="service-card" data-aos="zoom-in" data-aos-delay="160">
+            <i class="fa-solid fa-truck-medical"></i>
+            <h3>Urgent Care Basics</h3>
+            <p>تقييم سريع للأعراض الطارئة وتحديد الحاجة للتدخل أو التحويل.</p>
+          </article>
+
+          <article class="service-card" data-aos="zoom-in" data-aos-delay="240">
+            <i class="fa-solid fa-syringe"></i>
+            <h3>Preventive Health</h3>
+            <p>نصائح وقائية، screening حسب العمر والخطورة، ورفع الوعي الصحي.</p>
+          </article>
+
+          <article class="service-card" data-aos="zoom-in" data-aos-delay="320">
+            <i class="fa-solid fa-file-medical"></i>
+            <h3>Medical Reports</h3>
+            <p>توثيق طبي منظم، تلخيص حالة، وتحضير referrals أو follow-up notes.</p>
+          </article>
+
+          <article class="service-card" data-aos="zoom-in" data-aos-delay="400">
+            <i class="fa-solid fa-video"></i>
+            <h3>Telehealth Guidance</h3>
+            <p>استشارة أولية عن بعد للحالات المناسبة مع توصيات واضحة وآمنة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO / WORK REPOSITORY -->
+    <section class="section portfolio" id="portfolio">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-label">Medical Work Repository</span>
+          <h2>مستودع الأعمال والخبرات</h2>
+          <p>مكان يجمع العمل السريري، التعليم الصحي، الأبحاث، والعروض الطبية بشكل منظم.</p>
+        </div>
+
+        <div class="portfolio-filter" data-aos="fade-up">
+          <button class="filter-btn active" data-filter="all">الكل</button>
+          <button class="filter-btn" data-filter="clinical">Clinical</button>
+          <button class="filter-btn" data-filter="education">Education</button>
+          <button class="filter-btn" data-filter="research">Research</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="portfolio-card" data-category="clinical" data-aos="fade-up">
+            <div class="portfolio-icon"><i class="fa-solid fa-hospital-user"></i></div>
+            <span>Clinical Rotation</span>
+            <h3>Internal Medicine Case Logs</h3>
+            <p>توثيق حالات تعليمية بدون بيانات مرضى، مع clinical reasoning وخطة المتابعة.</p>
+            <a href="#" aria-label="Open item">View Summary <i class="fa-solid fa-arrow-left"></i></a>
+          </article>
+
+          <article class="portfolio-card" data-category="education" data-aos="fade-up" data-aos-delay="80">
+            <div class="portfolio-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+            <span>Health Education</span>
+            <h3>Patient Awareness Content</h3>
+            <p>منشورات مبسطة عن الضغط، السكري، مضادات الحيوية، وأعراض الخطر.</p>
+            <a href="#" aria-label="Open item">View Summary <i class="fa-solid fa-arrow-left"></i></a>
+          </article>
+
+          <article class="portfolio-card" data-category="research" data-aos="fade-up" data-aos-delay="160">
+            <div class="portfolio-icon"><i class="fa-solid fa-microscope"></i></div>
+            <span>Research</span>
+            <h3>Graduation Medical Project</h3>
+            <p>عرض بحثي طبي مع ملخص، منهجية، نتائج، ومهارات presentation علمية.</p>
+            <a href="#" aria-label="Open item">View Summary <i class="fa-solid fa-arrow-left"></i></a>
+          </article>
+
+          <article class="portfolio-card" data-category="clinical" data-aos="fade-up" data-aos-delay="240">
+            <div class="portfolio-icon"><i class="fa-solid fa-kit-medical"></i></div>
+            <span>Emergency</span>
+            <h3>Initial Assessment Checklists</h3>
+            <p>نماذج ABCDE وred flags تساعد على قرار آمن وسريع.</p>
+            <a href="#" aria-label="Open item">View Summary <i class="fa-solid fa-arrow-left"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREDENTIALS -->
+    <section class="section credentials" id="credentials">
+      <div class="container two-col">
+        <div class="section-copy" data-aos="fade-up">
+          <span class="section-label">Credentials</span>
+          <h2>المؤهلات والشهادات</h2>
+          <p>
+            هذا القسم مهم جدًا لأي طبيب حديث التخرج لأنه يختصر للجهات المعنية:
+            أين درس؟ ما المهارات الموثّقة؟ وما الدورات التي تزيد جاهزيته للعمل؟
+          </p>
+
+          <div class="credential-list">
+            <div class="credential-item">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <h4>Doctor of Medicine / MBBS</h4>
+                <p>University Name — 2026</p>
+              </div>
+            </div>
+            <div class="credential-item">
+              <i class="fa-solid fa-certificate"></i>
+              <div>
+                <h4>BLS Certified</h4>
+                <p>Basic Life Support & Emergency Response</p>
+              </div>
+            </div>
+            <div class="credential-item">
+              <i class="fa-solid fa-language"></i>
+              <div>
+                <h4>Arabic & English Medical Communication</h4>
+                <p>Patient interviews, documentation, and presentations</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline" data-aos="fade-up" data-aos-delay="120">
+          <div class="timeline-item">
+            <span>2026</span>
+            <h3>Graduation & Licensing Track</h3>
+            <p>Preparing for clinical practice, licensing steps, and supervised care.</p>
+          </div>
+          <div class="timeline-item">
+            <span>2025</span>
+            <h3>Clinical Rotations</h3>
+            <p>Internal medicine, surgery, pediatrics, emergency, and family medicine.</p>
+          </div>
+          <div class="timeline-item">
+            <span>2024</span>
+            <h3>Research & Presentation</h3>
+            <p>Scientific writing, medical presentation, and evidence-based summaries.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-label">Trust Signals</span>
+          <h2>ماذا يميّز التجربة؟</h2>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card" data-aos="fade-up">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>“شرح واضح، تعامل محترم، وخطة متابعة مفهومة.”</p>
+            <strong>Patient Feedback</strong>
+          </article>
+          <article class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>“Documentation organized and clinically relevant.”</p>
+            <strong>Supervisor Note</strong>
+          </article>
+          <article class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>“Excellent communication and calm decision-making.”</p>
+            <strong>Team Feedback</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="section booking" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-copy" data-aos="fade-up">
+          <span class="section-label">Booking & Contact</span>
+          <h2>احجز موعد أو تواصل لفرصة عمل / تدريب</h2>
+          <p>
+            النموذج التالي يعطي انطباع احترافي ويخدم أكثر من غرض: مريض يريد موعد،
+            عيادة تريد مقابلة، أو جهة طبية تريد الاطلاع على الخبرة.
+          </p>
+
+          <div class="contact-cards">
+            <a href="tel:+962790000000" class="contact-card">
+              <i class="fa-solid fa-phone"></i>
+              <span>+962 79 000 0000</span>
+            </a>
+            <a href="mailto:doctor@example.com" class="contact-card">
+              <i class="fa-solid fa-envelope"></i>
+              <span>doctor@example.com</span>
+            </a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" class="contact-card">
+              <i class="fa-brands fa-linkedin"></i>
+              <span>LinkedIn Profile</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="booking-form glass-card" id="bookingForm" data-aos="fade-up" data-aos-delay="120" novalidate>
+          <div class="form-row">
+            <label for="name">الاسم الكامل</label>
+            <input type="text" id="name" name="name" placeholder="مثال: أحمد محمد" required />
+          </div>
+
+          <div class="form-row two-inputs">
+            <div>
+              <label for="email">البريد الإلكتروني</label>
+              <input type="email" id="email" name="email" placeholder="name@email.com" required />
+            </div>
+            <div>
+              <label for="phone">رقم الهاتف</label>
+              <input type="tel" id="phone" name="phone" placeholder="07XXXXXXXX" required />
+            </div>
+          </div>
+
+          <div class="form-row two-inputs">
+            <div>
+              <label for="type">نوع التواصل</label>
+              <select id="type" name="type" required>
+                <option value="">اختر النوع</option>
+                <option>Consultation</option>
+                <option>Clinic Interview</option>
+                <option>Hospital Opportunity</option>
+                <option>Research Collaboration</option>
+              </select>
+            </div>
+            <div>
+              <label for="date">التاريخ المفضل</label>
+              <input type="date" id="date" name="date" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="message">الرسالة</label>
+            <textarea id="message" name="message" rows="5" placeholder="اكتب سبب التواصل أو وصف مختصر للحالة..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary full-btn">
+            <i class="fa-regular fa-paper-plane"></i>
+            إرسال الطلب
+          </button>
+          <p class="form-note">* هذا النموذج تجريبي Front-End. اربطه لاحقًا مع EmailJS أو Backend.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="brand footer-brand">
+          <span class="brand-icon"><i class="fa-solid fa-stethoscope"></i></span>
+          <span>
+            <strong>Dr. Adam Kareem</strong>
+            <small>Professional Medical Profile</small>
+          </span>
+        </a>
+        <p>Built for trust, clarity, medical credibility, and career opportunities.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#booking">Contact</a>
+      </div>
+
+      <div class="social-links">
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="ResearchGate"><i class="fa-brands fa-researchgate"></i></a>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Dr. Adam Kareem. All rights reserved.</div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
